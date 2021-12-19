@@ -1,0 +1,31 @@
+Welcome to the l4d2-docker wiki!
+#windows使用小技巧
+
+##打开防火墙端口
+在防火墙设置的高级设置里，在入站规则出添加tcp,udp 2334,2333,27015三个端口，如果只创建一个服务器，选2333或者2334其中一个就好了
+
+##docker进行微调
+直接在docker application应用中，进入控制台，在bash模式中进行修改，修改完后用
+`docker ps` //获取docker 容器信息
+`CONTAINER ID   IMAGE         COMMAND                  CREATED        STATUS        PORTS                                            NAMES
+15d4031e1aa2   hexo:latest   "/bin/sh -c ./entryp…"   17 hours ago   Up 17 hours   0.0.0.0:2334->2334/tcp, 0.0.0.0:2334->2334/udp   hexo`
+然后用`docker commit 15d4031e1aa2   hexo`对image进行更新，然后把现在容器删了重新再创建一个
+
+##部分docker修改需要root权限
+docker exec -ti -u root 15d4031e1aa2   bash
+
+##如果想要修改windows已经创建好的容器参数
+docker run -it --privileged --pid=host debian nsenter -t 1 -m -u -i sh
+然后在新创建好的container中进行操作
+docker的配置参数在 /var/lib/docker 文件夹中
+
+##为什么增加到3个端口
+如果docker和本地电脑是一台机器，我不知道27015会不会产生互相占用的情况，所以我两个服务器用的端口分别是2333和2334
+如果你不启用大厅匹配，其实只要把端口映射修改一下就好了，比如将27015容器端口映射到本机33333端口，直接可以用。
+但是你启用了大厅匹配，它默认创建的房间用的端口号是你开服务器参数的端口号，就会变成27015，别人是连接不进来的，所以多增加几个端口方便处理。
+如果你想用自己的端口，那你就按上面的《如果想要修改windows已经创建好的容器参数》来进行修改，一般为container/*****/config.v2****文件
+
+## tcp和udp最好都打开
+tcp用了rcon远程软件连接方便控制
+udp用于游戏连接
+
