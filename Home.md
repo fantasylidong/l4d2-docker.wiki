@@ -1,6 +1,9 @@
 Welcome to the l4d2-docker wiki!
 #windows使用小技巧
 
+## 启动命令
+docker run -p 2333:2333/tcp -p 2333:2333/udp -e PORT=2333 -e MAP="c2m1_highway" -e REGION=255 -e HOSTNAME="LEO" -e plugin="anna" -e steamid="STEAM_1:1:121430603" -v "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Left 4 Dead 2\\left4dead2\\addons":"/map" --name anna morzlee/l4d2
+
 ## 打开防火墙端口
 在防火墙设置的高级设置里，在入站规则出添加tcp,udp 2334,2333,27015三个端口，如果只创建一个服务器，选2333或者2334其中一个就好了
 
