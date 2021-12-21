@@ -44,3 +44,6 @@ udp用于游戏连接
 ## windows 端口冲突
 net stop hns
 net start hns
+
+# 本项目的Github Action用法
+在Action secrets里添加 DOCKERHUB_TOKEN DOCKERHUB_USERNAME 两个参数，token是你自己的dockerhub密码，username就是账号，然后只要项目有新更新，就会build 一个image
