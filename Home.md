@@ -41,3 +41,6 @@ docker的配置参数在 /var/lib/docker 文件夹中
 tcp用了rcon远程软件连接方便控制
 udp用于游戏连接
 
+## windows 端口冲突
+net stop hns
+net start hns
