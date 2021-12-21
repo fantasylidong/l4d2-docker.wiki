@@ -2,7 +2,7 @@ Welcome to the l4d2-docker wiki!
 
 # windows使用小技巧
 ## 介绍视频
-<video id="video" controls="" preload="none" poster="https://www.bilibili.com/video/BV1kM4y1c7WX#reply95912560544">
+https://www.bilibili.com/video/BV1kM4y1c7WX#reply95912560544
 
 ## 安装+启动命令
 anna：
