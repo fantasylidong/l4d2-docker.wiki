@@ -60,3 +60,4 @@ RUN git clone https://github.com/fantasylidong/L4D2-Competitive-Rework.git（你
 		echo "neko plugins packge installed"
 	fi
 在中英文Readme中添加你自己的plugin名字
+接着把你自己fork修改的项目，申请个pull request，检查没问题并且没冲突之后我就会merge request，接着就等待新的docker image生成就好了
