@@ -50,7 +50,7 @@ net start hns
 # 本项目的Github Action用法
 在Action secrets里添加 DOCKERHUB_TOKEN DOCKERHUB_USERNAME 两个参数，token是你自己的dockerhub密码，username就是账号，然后只要项目有新更新，就会build 一个image
 
-# 怎么像本项目添加自己的插件包
+# 怎么向本项目添加自己的插件包
 在Dockerfile文件中添加
 RUN git clone https://github.com/fantasylidong/L4D2-Competitive-Rework.git（你自己的）
 在entrypoint.sh文件中，修改plugins config命令，增加你自己插件包名字的属性
