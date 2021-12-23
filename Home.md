@@ -8,10 +8,12 @@ https://www.bilibili.com/video/BV1kM4y1c7WX#reply95912560544
 anna：
 docker run -p 2333:2333/tcp -p 2333:2333/udp -e password="918899283" -e steamgroup="25622692,26419628" -e PORT=2333 -e MAP="c2m1_highway" -e REGION=255 -e HOSTNAME="LEO" -e plugin="anne" -e steamid="STEAM_1:1:121430603" -v "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Left 4 Dead 2\\left4dead2\\addons":"/map" --name anne morzlee/l4d2
 
-docker run -p 2334:2334/tcp -p 2334:2334/udp -e password="918899283" -e steamgroup="25622692,26419628" -e PORT=2336 -e MAP="c2m1_highway" -e REGION=255 -e HOSTNAME="LEO" -e plugin="anne" -e steamid="STEAM_1:1:121430603" -v "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Left 4 Dead 2\\left4dead2\\addons":"/map" --name anne2 morzlee/l4d2
+docker run -p 2334:2334/tcp -p 2334:2334/udp -e password="918899283" -e steamgroup="25622692,26419628" -e PORT=2334 -e MAP="c2m1_highway" -e REGION=255 -e HOSTNAME="LEO" -e plugin="anne" -e steamid="STEAM_1:1:121430603" -v "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Left 4 Dead 2\\left4dead2\\addons":"/map" --name anne2 morzlee/l4d2
 
 neko：
-docker run -p 2336:2336/tcp -p 2336:2336/udp -e password="918899283" -e steamgroup="25622692,26419628" -e PORT=2334 -e MAP="c2m1_highway" -e REGION=255 -e HOSTNAME="LEO" -e plugin="neko" -e steamid="STEAM_1:1:121430603" -v "C:\Program Files (x86)\Steam\steamapps\common\Left 4 Dead 2\left4dead2\addons":"/map" --name neko morzlee/l4d2
+docker run -p 2336:2336/tcp -p 2336:2336/udp -e password="918899283" -e steamgroup="25622692,26419628" -e PORT=2336 -e MAP="c2m1_highway" -e REGION=255 -e HOSTNAME="LEO" -e plugin="neko" -e steamid="STEAM_1:1:121430603" -v "C:\Program Files (x86)\Steam\steamapps\common\Left 4 Dead 2\left4dead2\addons":"/map" --name neko morzlee/l4d2
+
+docker run -p 2337:2337/tcp -p 2337:2337/udp -e password="918899283" -e steamgroup="25622692,26419628" -e PORT=2337 -e MAP="c2m1_highway" -e REGION=255 -e HOSTNAME="LEO" -e plugin="neko" -e steamid="STEAM_1:1:121430603" -v "C:\Program Files (x86)\Steam\steamapps\common\Left 4 Dead 2\left4dead2\addons":"/map" --name neko morzlee/l4d2
 
 sirplease：
 docker run -p 2335:2335/tcp -p 2335:2335/udp -e password="918899283" -e steamgroup="25622692,26419628" -e PORT=2335 -e MAP="c2m1_highway" -e REGION=255 -e HOSTNAME="LEO" -e plugin="sirplease" -e steamid="STEAM_1:1:121430603" -v "C:\Program Files (x86)\Steam\steamapps\common\Left 4 Dead 2\left4dead2\addons":"/map" --name sirplease morzlee/l4d2
