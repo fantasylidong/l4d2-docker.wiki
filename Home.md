@@ -53,13 +53,13 @@ net start hns
 在Action secrets里添加 DOCKERHUB_TOKEN DOCKERHUB_USERNAME 两个参数，token是你自己的dockerhub密码，username就是账号，然后只要项目有新更新，就会build 一个image
 
 # 怎么向本项目添加自己的插件包
-1、在Dockerfile文件中添加 \n
-RUN git clone https://github.com/fantasylidong/L4D2-Competitive-Rework.git（你自己的）\n
-2、在entrypoint.sh文件中，修改plugins config命令，增加你自己插件包名字的属性\n
-        if [ "$plugin" = "neko"（你自己的） ]
-	then
-		cp  -r /home/louis/neko（你自己插件名字，一般为.git前面的英文字符串）/* l4d2/left4dead2/
-		echo "neko plugins packge installed"
-	fi
+1、在Dockerfile文件中添加 
+`RUN git clone https://github.com/fantasylidong/L4D2-Competitive-Rework.git（你自己的）`
+2、在entrypoint.sh文件中，修改plugins config命令，增加你自己插件包名字的属性
+        `if [ "$plugin" = "neko"（你自己的） ]`
+	`then`
+		`cp  -r /home/louis/neko（你自己插件名字，一般为.git前面的英文字符串）/* l4d2/left4dead2/`
+		`echo "neko plugins packge installed"`
+	`fi`
 3、在中英文Readme中添加你自己的plugin名字
 4、最后把你自己fork修改的项目，申请个pull request，检查没问题并且没冲突之后我就会merge request，接着就等待新的docker image生成就好了
